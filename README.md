@@ -504,6 +504,11 @@ Al final, te dejará en el prompt de la máquina virtual: admin@ryuk-server:~$.
 
 **¿Cómo usarlo?** Ya tenés control total del servidor. Podés copiar el correo  del admin que se mostró en los resultados junto con su contraseña descifrada y usarlo para el ataque web. Para salir de la sesión SSH y volver a tu Mac/Linux, escribí exit.
 
+**NOTA:** Si al momento de ejecutar el script se produce algun error, debe editar los archivos y modificar la ip segun la proporcionada durante el ataque.
+
+-edita archivo .bat de la carpeta ssh-probe: cambiar la ip segun asignada en "title SSH probe".
+-editar archivo probe.py: cambiar la ip segun asignada en "HOST_DEFAULT".
+
 ## 5.2 Credenciales de administrador débiles y predecibles (página web)
 
 A nivel de aplicación, se creó un usuario con rol de administrador cuyas credenciales son simples:
